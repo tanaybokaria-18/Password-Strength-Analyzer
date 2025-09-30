@@ -1,2 +1,2 @@
 # Password-Strength-Analyzer
-A browser-based tool that evaluates password strength using entropy calculations, character diversity, and common pattern detection. Provides real-time feedback and security tips
+A simple Java program that checks password strength based on length and special characters
